@@ -1,5 +1,7 @@
 # HRV WIMU Analyzer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25753445.svg)](https://doi.org/10.5281/zenodo.25753445)
+
 Analizador HRV en Python para archivos `.qul` (WIMU).
 
 Herramienta para analizar directamente archivos originales `.qul` generados por dispositivos **WIMU (RealTrack Systems)** y extraer métricas de **frecuencia cardíaca (FC)** y **variabilidad de la frecuencia cardíaca (VFC / HRV)** en ventanas de **3 minutos PRE y POST sesión**, sin necesidad de exportar tablas manualmente.
@@ -167,14 +169,14 @@ python hrv_pipeline.py single "ruta/archivo.qul"
 - **Afiliación**: Universidad de Murcia
 - **ORCID**: [0009-0002-6954-5343](https://orcid.org/0009-0002-6954-5343)
 
-### Cita recomendada (APA 7)
-```text
-Soler-Martí, S. (2026). HRV WIMU Analyzer (Versión 1.0.0) [Software].
-```
+### Citación
 
-> Una vez publicado el repositorio en GitHub o Zenodo, puedes añadir la URL o DOI al final de la referencia. El archivo [`CITATION.cff`](CITATION.cff) sigue el estándar **CFF 1.2.0**, lo que permite generar e importar la cita automáticamente desde plataformas compatibles como GitHub.
+Si utilizas **HRV WIMU Analyzer** en tu trabajo o investigación, cítalo como:
 
----
+> Soler-Martí, S. (2026). *HRV WIMU Analyzer* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25753445
+
+Los metadatos estructurados están disponibles en `CITATION.cff`.
+
 
 ## Licencia
 
