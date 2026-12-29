@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si utilizas este software en tu investigación o trabajo académico, por favor cítalo usando los siguientes metadatos."
+type: software
+title: "HRV WIMU Analyzer"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - family-names: "Soler-Martí"
+    given-names: "Sergio"
+    affiliation: "Universidad de Murcia"
+    orcid: "https://orcid.org/0009-0002-6954-5343"
+abstract: "Herramienta portable en Python para leer directamente archivos .qul de dispositivos WIMU, segmentar automáticamente ventanas de 3 minutos PRE y POST sesión con márgenes de seguridad configurables, calcular métricas de frecuencia cardíaca y variabilidad de la frecuencia cardíaca (HRV) en dominio temporal, no lineal y frecuencial, y exportar resultados en Excel, CSV y gráficas de verificación."
+keywords:
+  - HRV
+  - heart rate variability
+  - WIMU
+  - qul
+  - SPRO
+  - sports science
+  - Python
